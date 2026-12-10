@@ -38,6 +38,28 @@ PARKED_DOMAIN_RE = re.compile(
 )
 PARKED_MAX_BYTES = 2048
 
+WAF_CHALLENGE_RE = re.compile(
+    r"cf-browser-verification|just a moment\.\.\.|attention required! \| cloudflare"
+    r"|cf-chl-bypass|challenges\.cloudflare\.com|turnstile|geetest"
+    r"|请输入验证码|安全验证|人机验证|滑动验证|访问过于频繁|waf拦截",
+    re.IGNORECASE,
+)
+
+
+def detect_waf_hint(resp: httpx.Response) -> str:
+    """Detect common anti-crawler / CAPTCHA / WAF challenge signatures in an HTTP response."""
+    cf_mitigated = (resp.headers.get("cf-mitigated") or "").strip()
+    if cf_mitigated:
+        return f"cf-mitigated:{cf_mitigated}"
+    snippet = (resp.text or "")[:16384]
+    match = WAF_CHALLENGE_RE.search(snippet)
+    if match:
+        return match.group(0)
+    server = (resp.headers.get("server") or "").lower()
+    if resp.status_code in (403, 429, 503) and "cloudflare" in server:
+        return "cloudflare_block"
+    return ""
+
 MEDIA_PATH_RE = re.compile(r"\.(?:m3u8|mp4)$", re.IGNORECASE)
 _L4_BROWSER_SEMS: WeakKeyDictionary[asyncio.AbstractEventLoop, asyncio.Semaphore] = (
     WeakKeyDictionary()
@@ -133,6 +155,24 @@ class SourceProbeReport(BaseModel):
             else:
                 break
         return depth
+
+
+BADGE_ORDER: dict[str, int] = {"🟢": 0, "🟡": 1, "🔴": 2}
+
+
+def sort_reports(reports: list[SourceProbeReport]) -> list[SourceProbeReport]:
+    """Sort source probe reports by health tier (🟢 -> 🟡 -> 🔴), passed depth, active status, and latency."""
+    return sorted(
+        reports,
+        key=lambda r: (
+            BADGE_ORDER.get(r.badge, 9),
+            -r.passed_depth,
+            0 if r.anti_crawler else 1,
+            0 if not r.deprecated else 1,
+            r.total_latency_ms,
+            r.name.lower(),
+        ),
+    )
 
 
 @dataclass(slots=True)
@@ -295,7 +335,7 @@ def resolve_url(base_url: str, raw_target: str, template: str = "") -> str:
 def _substitute_placeholders(obj: Any, mapping: dict[str, str], *, url_encode: bool = False) -> Any:
     if isinstance(obj, str):
         out = obj
-        for key, val in mapping.items():
+        for key, val in sorted(mapping.items(), key=lambda kv: -len(kv[0])):
             replacement = quote(val, safe="") if url_encode else val
             out = out.replace(key, replacement)
         return out
@@ -401,20 +441,24 @@ async def probe_l1_reachable(
     latency = round((time.perf_counter() - t0) * 1000, 1)
     final_url = str(resp.url)
     content_bytes = len(resp.content)
+    waf_hint = detect_waf_hint(resp)
 
     if resp.status_code >= 400:
+        err_evidence: dict[str, Any] = {"status_code": resp.status_code, "url": final_url}
+        if waf_hint:
+            err_evidence["waf_hint"] = waf_hint
         if rule.anti_crawler_enabled and resp.status_code in (401, 403, 429, 503):
             return ProbeResult(
                 status="skipped",
                 latency_ms=latency,
                 reason="anti_crawler",
-                evidence={"status_code": resp.status_code, "url": final_url},
+                evidence=err_evidence,
             )
         return ProbeResult(
             status="failed",
             latency_ms=latency,
             reason=f"http_{resp.status_code}",
-            evidence={"status_code": resp.status_code, "url": final_url},
+            evidence=err_evidence,
         )
 
     body_text = resp.text or ""
@@ -432,15 +476,18 @@ async def probe_l1_reachable(
                 },
             )
 
+    ok_evidence: dict[str, Any] = {
+        "status_code": resp.status_code,
+        "url": final_url,
+        "content_bytes": content_bytes,
+    }
+    if waf_hint:
+        ok_evidence["waf_hint"] = waf_hint
     return ProbeResult(
         status="passed",
         latency_ms=latency,
         reason="ok",
-        evidence={
-            "status_code": resp.status_code,
-            "url": final_url,
-            "content_bytes": content_bytes,
-        },
+        evidence=ok_evidence,
     )
 
 
@@ -488,6 +535,7 @@ async def _search_xpath_keyword(
     keyword: str,
     client: httpx.AsyncClient,
     limiter: RequestLimiter | None,
+    meta_out: dict[str, Any] | None = None,
 ) -> tuple[list[SearchHit], str]:
     if not rule.searchURL.strip() or not rule.searchList.strip():
         return [], "missing_search_xpath_config"
@@ -514,6 +562,13 @@ async def _search_xpath_keyword(
             return await client.get(target_url, headers=headers)
 
         resp = await (limiter.run(target_url, _do_get) if limiter else _do_get())
+
+    if meta_out is not None:
+        meta_out["last_url"] = str(resp.url)
+        meta_out["status_code"] = resp.status_code
+        waf_hint = detect_waf_hint(resp)
+        if waf_hint:
+            meta_out["waf_hint"] = waf_hint
 
     if resp.status_code >= 400:
         return [], f"http_{resp.status_code}"
@@ -564,6 +619,7 @@ async def _search_api_keyword(
     keyword: str,
     client: httpx.AsyncClient,
     limiter: RequestLimiter | None,
+    meta_out: dict[str, Any] | None = None,
 ) -> tuple[list[SearchHit], str]:
     cfg = rule.searchApiConfig
     if cfg is None:
@@ -576,6 +632,13 @@ async def _search_api_keyword(
         {"@keyword": keyword},
         limiter,
     )
+    if meta_out is not None:
+        meta_out["last_url"] = str(resp.url)
+        meta_out["status_code"] = resp.status_code
+        waf_hint = detect_waf_hint(resp)
+        if waf_hint:
+            meta_out["waf_hint"] = waf_hint
+
     if resp.status_code >= 400:
         return [], f"http_{resp.status_code}"
 
@@ -668,17 +731,25 @@ async def probe_l2_search(
     t0 = time.perf_counter()
     tried_keywords: list[str] = []
     reasons: list[str] = []
+    last_meta: dict[str, Any] = {}
 
     for keyword in keywords:
         tried_keywords.append(keyword)
+        step_meta: dict[str, Any] = {}
         try:
             if rule.effective_search_mode == "api":
-                hits, reason = await _search_api_keyword(rule, keyword, client, limiter)
+                hits, reason = await _search_api_keyword(
+                    rule, keyword, client, limiter, meta_out=step_meta
+                )
             else:
-                hits, reason = await _search_xpath_keyword(rule, keyword, client, limiter)
+                hits, reason = await _search_xpath_keyword(
+                    rule, keyword, client, limiter, meta_out=step_meta
+                )
         except Exception as exc:
             reason = classify_http_exception(exc)
             hits = []
+        if step_meta:
+            last_meta.update(step_meta)
 
         if hits:
             latency = round((time.perf_counter() - t0) * 1000, 1)
@@ -704,16 +775,23 @@ async def probe_l2_search(
     latency = round((time.perf_counter() - t0) * 1000, 1)
     non_empty_errors = [r for r in reasons if r != "empty_search_results"]
     final_reason = non_empty_errors[0] if non_empty_errors else "empty_search_results"
+    fail_ev: dict[str, Any] = {
+        "mode": rule.effective_search_mode,
+        "tried_keywords": tried_keywords,
+        "reasons": reasons,
+    }
+    if "last_url" in last_meta:
+        fail_ev["last_url"] = last_meta["last_url"]
+    if "status_code" in last_meta:
+        fail_ev["status_code"] = last_meta["status_code"]
+    if "waf_hint" in last_meta:
+        fail_ev["waf_hint"] = last_meta["waf_hint"]
     return (
         ProbeResult(
             status="failed",
             latency_ms=latency,
             reason=final_reason,
-            evidence={
-                "mode": rule.effective_search_mode,
-                "tried_keywords": tried_keywords,
-                "reasons": reasons,
-            },
+            evidence=fail_ev,
         ),
         None,
     )
@@ -724,9 +802,27 @@ def _build_episode_page_url(
     ep_page: EpisodePageConfig | None,
     raw_source: str,
     raw_ep_url: str,
+    *,
+    extra_vars: dict[str, str] | None = None,
+    road_index: int = 0,
+    episode_index: int = 0,
 ) -> str:
     if ep_page is not None and ep_page.url.strip():
-        mapping = {"@source": raw_source, "@episodeUrl": raw_ep_url}
+        mapping: dict[str, str] = {}
+        if extra_vars:
+            for k, v in extra_vars.items():
+                key = k if k.startswith("@") else f"@{k}"
+                mapping[key] = v
+        mapping.update(
+            {
+                "@source": raw_source,
+                "@episodeUrl": raw_ep_url,
+                "@roadIndex": str(road_index),
+                "@roadNumber": str(road_index + 1),
+                "@episodeIndex": str(episode_index),
+                "@episodeNumber": str(episode_index + 1),
+            }
+        )
         page_url = _substitute_placeholders(ep_page.url.strip(), mapping, url_encode=True)
         query_dict = _substitute_placeholders(ep_page.query, mapping, url_encode=False)
         if query_dict:
@@ -751,15 +847,22 @@ async def _probe_chapter_xpath(
         return await client.get(hit.detail_url, headers=headers)
 
     resp = await (limiter.run(hit.detail_url, _do_get) if limiter else _do_get())
+    waf_hint = detect_waf_hint(resp)
     if resp.status_code >= 400:
-        return f"http_{resp.status_code}", {
+        err_ev: dict[str, Any] = {
             "status_code": resp.status_code,
             "detail_url": hit.detail_url,
         }
+        if waf_hint:
+            err_ev["waf_hint"] = waf_hint
+        return f"http_{resp.status_code}", err_ev
 
     doc = _parse_html_document(resp.text)
     if doc is None:
-        return "empty_html", {"detail_url": hit.detail_url}
+        empty_ev: dict[str, Any] = {"detail_url": hit.detail_url}
+        if waf_hint:
+            empty_ev["waf_hint"] = waf_hint
+        return "empty_html", empty_ev
 
     roads_expr = rule.chapterRoads.strip()
     try:
@@ -838,16 +941,32 @@ async def _probe_chapter_api(
         {"@source": hit.raw_source},
         limiter,
     )
+    waf_hint = detect_waf_hint(resp)
     if resp.status_code >= 400:
-        return f"http_{resp.status_code}", {
+        err_ev: dict[str, Any] = {
             "status_code": resp.status_code,
             "detail_url": hit.detail_url,
         }
+        if waf_hint:
+            err_ev["waf_hint"] = waf_hint
+        return f"http_{resp.status_code}", err_ev
 
     try:
         payload = resp.json()
     except ValueError:
-        return "invalid_json", {"detail_url": hit.detail_url}
+        inv_ev: dict[str, Any] = {"detail_url": hit.detail_url}
+        if waf_hint:
+            inv_ev["waf_hint"] = waf_hint
+        return "invalid_json", inv_ev
+
+    root_vars: dict[str, str] = {}
+    for var_name, var_expr in (cfg.variables or {}).items():
+        if var_expr and var_expr.strip():
+            try:
+                var_vals = _jsonpath_values(payload, var_expr)
+            except Exception:
+                var_vals = []
+            root_vars[var_name] = _scalar_to_str(var_vals[0]) if var_vals else ""
 
     valid_road_count = 0
     total_episodes = 0
@@ -863,7 +982,7 @@ async def _probe_chapter_api(
         if not roads:
             return "no_chapter_roads", {"mode": "api", "detail_url": hit.detail_url}
 
-        for road_str in roads:
+        for road_idx, road_str in enumerate(roads):
             ep_chunks = [e for e in road_str.split(cfg.episodeSeparator or "#") if e.strip()]
             road_eps: list[str] = []
             for chunk in ep_chunks:
@@ -880,38 +999,57 @@ async def _probe_chapter_api(
                         cfg.episodePage,
                         hit.raw_source,
                         road_eps[0],
+                        extra_vars=root_vars,
+                        road_index=road_idx,
+                        episode_index=0,
                     )
     else:
         roads = _jsonpath_values(payload, cfg.roadsPath or "$")
         if not roads:
             return "no_chapter_roads", {"mode": "api", "detail_url": hit.detail_url}
 
-        for road_obj in roads:
+        has_ep_url_path = bool(cfg.episodeUrlPath.strip())
+        has_ep_page_tpl = bool(cfg.episodePage is not None and cfg.episodePage.url.strip())
+
+        for road_idx, road_obj in enumerate(roads):
             ep_items = (
                 _jsonpath_values(road_obj, cfg.episodesPath)
                 if cfg.episodesPath.strip()
                 else [road_obj]
             )
-            road_eps = []
-            for ep_obj in ep_items:
-                vals = (
-                    _jsonpath_values(ep_obj, cfg.episodeUrlPath)
-                    if cfg.episodeUrlPath.strip()
-                    else [ep_obj]
+            road_ep_urls: list[str] = []
+            for ep_idx, ep_obj in enumerate(ep_items):
+                if has_ep_url_path:
+                    vals = _jsonpath_values(ep_obj, cfg.episodeUrlPath)
+                    raw_ep = _scalar_to_str(vals[0]) if vals else ""
+                    if not raw_ep and not has_ep_page_tpl:
+                        continue
+                elif has_ep_page_tpl:
+                    if ep_obj is None:
+                        continue
+                    raw_ep = ""
+                else:
+                    raw_ep = _scalar_to_str(ep_obj)
+                    if not raw_ep:
+                        continue
+
+                ep_url = _build_episode_page_url(
+                    rule.baseURL,
+                    cfg.episodePage,
+                    hit.raw_source,
+                    raw_ep,
+                    extra_vars=root_vars,
+                    road_index=road_idx,
+                    episode_index=ep_idx,
                 )
-                raw_ep = _scalar_to_str(vals[0]) if vals else ""
-                if raw_ep:
-                    road_eps.append(raw_ep)
-            if road_eps:
+                if ep_url:
+                    road_ep_urls.append(ep_url)
+
+            if road_ep_urls:
                 valid_road_count += 1
-                total_episodes += len(road_eps)
+                total_episodes += len(road_ep_urls)
                 if not first_episode_url:
-                    first_episode_url = _build_episode_page_url(
-                        rule.baseURL,
-                        cfg.episodePage,
-                        hit.raw_source,
-                        road_eps[0],
-                    )
+                    first_episode_url = road_ep_urls[0]
 
     if valid_road_count >= 1 and total_episodes >= 1:
         return "ok", {

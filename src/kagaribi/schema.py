@@ -8,7 +8,7 @@ import tempfile
 from pathlib import Path
 from typing import Any, Literal
 
-from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
+from pydantic import BaseModel, ConfigDict, Field, PrivateAttr, field_validator, model_validator
 
 ScalarValue = str | int | float | bool
 
@@ -69,6 +69,7 @@ class ChapterApiConfig(BaseModel):
     roadSeparator: str = "$$$"
     episodeSeparator: str = "#"
     fieldSeparator: str = "$"
+    variables: dict[str, str] = Field(default_factory=dict)
     episodePage: EpisodePageConfig | None = None
 
 
@@ -106,14 +107,17 @@ class RuleIndexEntry(BaseModel):
 
 
 class KazumiRule(BaseModel):
-    """Unified Kazumi rule schema compatible with legacy XPath (api 1-8) and JSON API (api 8-9)."""
+    """Unified Kazumi rule schema compatible with legacy XPath (api 1-8) and JSON API (api 8-10)."""
 
     model_config = ConfigDict(extra="allow")
+
+    _source_path: Path | None = PrivateAttr(default=None)
 
     api: str
     type: str = "anime"
     name: str
     version: str = "1.0"
+    author: str = ""
     deprecated: bool = False
 
     muliSources: bool = True
@@ -172,6 +176,10 @@ class KazumiRule(BaseModel):
     def anti_crawler_enabled(self) -> bool:
         return bool(self.antiCrawlerConfig and self.antiCrawlerConfig.enabled)
 
+    @property
+    def source_path(self) -> Path | None:
+        return self._source_path
+
 
 def resolve_rules_path(raw_path: str | Path) -> Path:
     """Resolve local rules directory path, supporting POSIX /tmp/... paths on Windows."""
@@ -191,7 +199,9 @@ def load_rule(path: str | Path) -> KazumiRule:
     """Parse and validate a single Kazumi <Name>.json rule file."""
     file_path = Path(path)
     data = json.loads(file_path.read_text(encoding="utf-8"))
-    return KazumiRule.model_validate(data)
+    rule = KazumiRule.model_validate(data)
+    rule._source_path = file_path.resolve()
+    return rule
 
 
 def load_index(path: str | Path) -> list[RuleIndexEntry]:

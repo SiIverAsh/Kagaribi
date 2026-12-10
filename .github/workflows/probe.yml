@@ -68,9 +68,9 @@ jobs:
           fi
 
       - name: Clone Predidit/KazumiRules
-        run: git clone --depth 1 https://github.com/Predidit/KazumiRules /tmp/kazumi-rules
+        run: git clone --filter=blob:none https://github.com/Predidit/KazumiRules /tmp/kazumi-rules
 
-      - name: Run Kagaribi probe
+      - name: Run Kagaribi probe, pure feed, and diagnostics
         run: |
           mkdir -p dist_pages
           DEEP_FLAG=""
@@ -81,12 +81,17 @@ jobs:
             --rules /tmp/kazumi-rules \
             --out dist_pages/report.json \
             --md dist_pages/report.md \
+            --publish-dir dist_pages \
+            --publish-variants \
+            --diagnostics-dir dist_pages \
             $DEEP_FLAG
           cp dist_pages/report.md dist_pages/README.md
           cp dist_pages/report.md dist_pages/index.md
           cat dist_pages/report.md >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          cat dist_pages/diagnostics.md >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Publish report to gh-pages
+      - name: Publish pure subscription feed, leaderboard & patches to gh-pages
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -95,6 +100,6 @@ jobs:
           git init -b gh-pages
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add .nojekyll report.json report.md README.md index.md
-          git commit -m "chore(report): update source health leaderboard ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git add -A
+          git commit -m "chore(feed): update pure subscription feed & diagnostics ($(date -u +'%Y-%m-%d %H:%M UTC'))"
           git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages:gh-pages
