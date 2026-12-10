@@ -14,11 +14,11 @@
 
 在 Kazumi **设置 -> 规则管理 -> 自定义规则仓库地址** 填入以下任一地址即可自动拉取经探测验证的纯净源：
 
-| 订阅通道 | 收录策略 | GitHub Pages 地址 | GitHub Raw 镜像地址 |
+| 订阅通道 | 收录策略 | 主页直连地址（推荐 · 国内免代理） | jsDelivr CDN 备用镜像 |
 | :--- | :--- | :--- | :--- |
-| **默认纯净全量**（推荐） | 全部实测 `🟢 healthy` 源（含复活旧源，零验证码死源） | `https://siiverash.github.io/Kagaribi/` | `https://raw.githubusercontent.com/SiIverAsh/Kagaribi/gh-pages/` |
-| **严格现役子集** | 仅限上游 `index.json` 未弃用且 `🟢 healthy` 的源 | `https://siiverash.github.io/Kagaribi/active/` | `https://raw.githubusercontent.com/SiIverAsh/Kagaribi/gh-pages/active/` |
-| **含验证码扩展集** | `🟢 healthy` + 启用 `antiCrawler` 验证码保护的现役源 | `https://siiverash.github.io/Kagaribi/with-captcha/` | `https://raw.githubusercontent.com/SiIverAsh/Kagaribi/gh-pages/with-captcha/` |
+| **默认纯净全量**（推荐） | 全部实测 `🟢 healthy` 源（含复活旧源，零验证码死源） | `https://silverash.site/Kagaribi/` | `https://cdn.jsdelivr.net/gh/SiIverAsh/Kagaribi@gh-pages/` |
+| **含验证码扩展集** | `🟢 healthy` + 启用 `antiCrawler` 验证码保护的现役源 | `https://silverash.site/Kagaribi/with-captcha/` | `https://cdn.jsdelivr.net/gh/SiIverAsh/Kagaribi@gh-pages/with-captcha/` |
+| **严格现役子集** | 仅限上游 `index.json` 未弃用且 `🟢 healthy` 的源 | `https://silverash.site/Kagaribi/active/` | `https://cdn.jsdelivr.net/gh/SiIverAsh/Kagaribi@gh-pages/active/` |
 
 ---
 
