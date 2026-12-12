@@ -1,0 +1,4808 @@
+{
+  "generated_at": "2026-12-12T05:06:12Z",
+  "rules_source": "/tmp/kazumi-rules",
+  "deep": false,
+  "elapsed_s": 39.22,
+  "summary": {
+    "total": 89,
+    "active_total": 12,
+    "healthy": 17,
+    "degraded": 20,
+    "dead": 52,
+    "active_healthy": 6,
+    "active_degraded": 3,
+    "active_dead": 3,
+    "healthy_revivable": 11,
+    "degraded_domain_redirect": 3,
+    "degraded_anti_crawler": 3,
+    "degraded_selector_broken": 14,
+    "parked_domains": 1,
+    "anti_crawler_skipped": 4,
+    "l1_passed": 36,
+    "l2_passed": 19,
+    "l3_passed": 17,
+    "l4_passed": 0
+  },
+  "sources": [
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 1043.8,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_active",
+      "diagnosis_summary": "命中「海贼王」(1线路/12集)",
+      "name": "giriGiriLove",
+      "api": "9",
+      "version": "2.7",
+      "base_url": "https://ani.girigirilove.com",
+      "search_mode": "api",
+      "chapter_mode": "api",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 353.5,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://ani.girigirilove.com",
+          "content_bytes": 5900
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 420.8,
+        "reason": "ok",
+        "evidence": {
+          "mode": "api",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 1,
+          "first_name": "海贼王女",
+          "detail_url": "https://m3u8.girigirilove.com/api.php/Vod/get_detail"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 269.5,
+        "reason": "ok",
+        "evidence": {
+          "mode": "api",
+          "detail_url": "https://m3u8.girigirilove.com/api.php/Vod/get_detail",
+          "road_count": 1,
+          "episode_count": 12,
+          "first_episode_url": "https://pl.girigirilove.com/addons/aplyer/atom.php?key=0&url=https%3A%2F%2Fana.girigirilove.com%2Fzijian%2Foldanime%2F2002%2F04%2FFenaPiratePrincess%2F01.mp4"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 1192.2,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_active",
+      "diagnosis_summary": "命中「海贼王」(1线路/12集)",
+      "name": "moonci",
+      "api": "9",
+      "version": "1.1",
+      "base_url": "https://www.moonci.com/",
+      "search_mode": "api",
+      "chapter_mode": "xpath",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 642.8,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.moonci.com/",
+          "content_bytes": 86917
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 276.1,
+        "reason": "ok",
+        "evidence": {
+          "mode": "api",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 1,
+          "first_name": "海贼王女",
+          "detail_url": "https://www.moonci.com/anime/2790.html"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 273.3,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://www.moonci.com/anime/2790.html",
+          "road_count": 1,
+          "episode_count": 12,
+          "first_episode_url": "https://www.moonci.com/anime/2790/play/1-1.html"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 1840.7,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_active",
+      "diagnosis_summary": "命中「海贼王」(1线路/1集)",
+      "name": "7sefun",
+      "api": "4",
+      "version": "1.3",
+      "base_url": "https://www.7sefun.top/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 1090.6,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.7sefun.top/",
+          "content_bytes": 36311
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 412.5,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 12,
+          "first_name": "海贼王剧场版7：机关城的机械巨兵",
+          "detail_url": "https://www.7sefun.top/voddetail/34543.html"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 337.6,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://www.7sefun.top/voddetail/34543.html",
+          "road_count": 1,
+          "episode_count": 1,
+          "first_episode_url": "https://www.7sefun.top/vodplay/34543-1-1.html"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 1928.5,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_active",
+      "diagnosis_summary": "命中「海贼王」(1线路/1113集)",
+      "name": "xzh",
+      "api": "10",
+      "version": "1.0",
+      "base_url": "https://xzhacg.com",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 747.1,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://xzhacg.com",
+          "content_bytes": 95360
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 683.3,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 2,
+          "first_name": "海贼王",
+          "detail_url": "https://xzhacg.com/anime/758/"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 498.1,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://xzhacg.com/anime/758/",
+          "road_count": 1,
+          "episode_count": 1113,
+          "first_episode_url": "https://xzhacg.com/anime/758/"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 2007.5,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_active",
+      "diagnosis_summary": "命中「海贼王」(2线路/2360集)",
+      "name": "DM84",
+      "api": "5",
+      "version": "1.4",
+      "base_url": "https://dmbus.cc/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 1195.3,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://dmbus.cc/",
+          "content_bytes": 40203
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 346.9,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 5,
+          "first_name": "海贼王",
+          "detail_url": "https://dmbus.cc/v/71.html"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 465.3,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://dmbus.cc/v/71.html",
+          "road_count": 2,
+          "episode_count": 2360,
+          "first_episode_url": "https://dmbus.cc/p/71-1-1180.html"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 2170.8,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_active",
+      "diagnosis_summary": "命中「海贼王」(3线路/2394集)",
+      "name": "huazidm",
+      "api": "8",
+      "version": "1.0",
+      "base_url": "https://www.huazidm.com",
+      "search_mode": "api",
+      "chapter_mode": "api",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 827.3,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.huazidm.com",
+          "content_bytes": 2355
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 374.4,
+        "reason": "ok",
+        "evidence": {
+          "mode": "api",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 23,
+          "first_name": "航海王",
+          "detail_url": "https://www.huazidm.com/api/videos/3831"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 969.1,
+        "reason": "ok",
+        "evidence": {
+          "mode": "api",
+          "detail_url": "https://www.huazidm.com/api/videos/3831",
+          "road_count": 3,
+          "episode_count": 2394,
+          "first_episode_url": "https://www.huazidm.com/#/anime/3831?from=0&ep=1"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 853.8,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_revivable",
+      "diagnosis_summary": "命中「海贼王」(1线路/1018集)，虽标 deprecated 但实测可用",
+      "name": "yishijie",
+      "api": "4",
+      "version": "1.1",
+      "base_url": "https://www.dmmiku.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 365.2,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.dmmiku.com/",
+          "content_bytes": 81136
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 262.5,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 5,
+          "first_name": "新番海贼王",
+          "detail_url": "https://www.dmmiku.com/index.php/vod/detail/id/1293.html"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 226.1,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://www.dmmiku.com/index.php/vod/detail/id/1293.html",
+          "road_count": 1,
+          "episode_count": 1018,
+          "first_episode_url": "https://www.dmmiku.com/index.php/vod/play/id/1293/sid/1/nid/1.html"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 913.3,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_revivable",
+      "diagnosis_summary": "命中「海贼王」(1线路/5集)，虽标 deprecated 但实测可用",
+      "name": "omofun",
+      "api": "5",
+      "version": "1.0.1",
+      "base_url": "https://omofun.in/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 349.1,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://omofun.in/",
+          "content_bytes": 49266
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 305.5,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 24,
+          "first_name": "海贼王谈恋爱",
+          "detail_url": "https://omofun.in/vod/detail/2025314279.html"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 258.7,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://omofun.in/vod/detail/2025314279.html",
+          "road_count": 1,
+          "episode_count": 5,
+          "first_episode_url": "https://omofun.in/vod/play/2025314279/ep1.html"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 1246.7,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_revivable",
+      "diagnosis_summary": "命中「海贼王」(4线路/4721集)，虽标 deprecated 但实测可用",
+      "name": "MXdm",
+      "api": "5",
+      "version": "2.4",
+      "base_url": "https://www.dcc3.com",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 671.9,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.880nnn.com/",
+          "content_bytes": 34354
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 246.0,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 12,
+          "first_name": "海贼王",
+          "detail_url": "https://www.dcc3.com/detail/1180/"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 328.8,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://www.dcc3.com/detail/1180/",
+          "road_count": 4,
+          "episode_count": 4721,
+          "first_episode_url": "https://www.880nnn.com/play/1180-1-1/"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 1581.0,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_revivable",
+      "diagnosis_summary": "命中「海贼王」(1线路/2集)，虽标 deprecated 但实测可用",
+      "name": "WYDM",
+      "api": "4",
+      "version": "1.2",
+      "base_url": "https://www.vdm5.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 781.7,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.vdm5.com/",
+          "content_bytes": 86357
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 412.1,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 10,
+          "first_name": "乐高航海王",
+          "detail_url": "https://www.vdm5.com/vodetail_legaohanghaiwang.html"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 387.2,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://www.vdm5.com/vodetail_legaohanghaiwang.html",
+          "road_count": 1,
+          "episode_count": 2,
+          "first_episode_url": "https://www.vdm5.com/dmplay_legaohanghaiwang-1-1.html"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 1839.3,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_revivable",
+      "diagnosis_summary": "命中「海贼王」(2线路/2360集)，虽标 deprecated 但实测可用",
+      "name": "akianime",
+      "api": "4",
+      "version": "1.4",
+      "base_url": "https://www.akianime.cc/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 751.6,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.akianime.cc/",
+          "content_bytes": 106142
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 461.6,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 10,
+          "first_name": "海贼王",
+          "detail_url": "https://www.akianime.cc/bgmplay/IDDDDE-1-1.html"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 626.1,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://www.akianime.cc/bgmplay/IDDDDE-1-1.html",
+          "road_count": 2,
+          "episode_count": 2360,
+          "first_episode_url": "https://www.akianime.cc/bgmplay/IDDDDE-3-1.html"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 2162.6,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_revivable",
+      "diagnosis_summary": "命中「海贼王」(1线路/12集)，虽标 deprecated 但实测可用",
+      "name": "aafun",
+      "api": "4",
+      "version": "1.2",
+      "base_url": "https://www.moonci.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 1487.3,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.moonci.com/",
+          "content_bytes": 86917
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 311.0,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 1,
+          "first_name": "海贼王女 查看详情",
+          "detail_url": "https://www.moonci.com/anime/2790.html"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 364.3,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://www.moonci.com/anime/2790.html",
+          "road_count": 1,
+          "episode_count": 12,
+          "first_episode_url": "https://www.moonci.com/anime/2790/play/1-1.html"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 2481.9,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_revivable",
+      "diagnosis_summary": "命中「海贼王」(1线路/5集)，虽标 deprecated 但实测可用",
+      "name": "sorani",
+      "api": "8",
+      "version": "1.0",
+      "base_url": "https://www.sorani.net/",
+      "search_mode": "api",
+      "chapter_mode": "api",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 1209.9,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.sorani.net/",
+          "content_bytes": 706682
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 947.2,
+        "reason": "ok",
+        "evidence": {
+          "mode": "api",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 19,
+          "first_name": "海贼王谈恋爱",
+          "detail_url": "https://api.sorani.cc/sorani-cms/api/video/58"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 324.8,
+        "reason": "ok",
+        "evidence": {
+          "mode": "api",
+          "detail_url": "https://api.sorani.cc/sorani-cms/api/video/58",
+          "road_count": 1,
+          "episode_count": 5,
+          "first_episode_url": "https://www.sorani.net/anime/mal/58/episode/1.0"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 2501.0,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_revivable",
+      "diagnosis_summary": "命中「海贼王」(1线路/1113集)，虽标 deprecated 但实测可用",
+      "name": "xfdmnext",
+      "api": "8",
+      "version": "1.1",
+      "base_url": "https://next.xifanacg.com/",
+      "search_mode": "api",
+      "chapter_mode": "api",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 562.4,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://next.xifanacg.com/",
+          "content_bytes": 506005
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 579.2,
+        "reason": "ok",
+        "evidence": {
+          "mode": "api",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 3,
+          "first_name": "航海王",
+          "detail_url": "https://api.xifanacg.com/rest/v1/rpc/get_anime_detail"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 1359.4,
+        "reason": "ok",
+        "evidence": {
+          "mode": "api",
+          "detail_url": "https://api.xifanacg.com/rest/v1/rpc/get_anime_detail",
+          "road_count": 1,
+          "episode_count": 1113,
+          "first_episode_url": "https://next.xifanacg.com/anime/1020/play/14617"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 2639.1,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_revivable",
+      "diagnosis_summary": "命中「海贼王」(1线路/1集)，虽标 deprecated 但实测可用",
+      "name": "milimili",
+      "api": "8",
+      "version": "1.0",
+      "base_url": "https://milimili.moe",
+      "search_mode": "api",
+      "chapter_mode": "api",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 2102.9,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://milimili.moe",
+          "content_bytes": 248602
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 236.0,
+        "reason": "ok",
+        "evidence": {
+          "mode": "api",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 8,
+          "first_name": "海贼王女",
+          "detail_url": "https://milimili.moe/milimili.platform.v1.PlatformService/GetBangumi"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 300.2,
+        "reason": "ok",
+        "evidence": {
+          "mode": "api",
+          "detail_url": "https://milimili.moe/milimili.platform.v1.PlatformService/GetBangumi",
+          "road_count": 1,
+          "episode_count": 1,
+          "first_episode_url": "https://milimili.moe/watch?ep="
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 2812.4,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_revivable",
+      "diagnosis_summary": "命中「海贼王」(4线路/8集)，虽标 deprecated 但实测可用",
+      "name": "FQDM",
+      "api": "7",
+      "version": "2.0",
+      "base_url": "https://www.fqdm.cc/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 1384.9,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.fqdm.cc/",
+          "content_bytes": 76418
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 868.4,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 16,
+          "first_name": "乐高航海王",
+          "detail_url": "https://www.fqdm.cc/index.php/vod/detail/id/13407.html"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 559.1,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://www.fqdm.cc/index.php/vod/detail/id/13407.html",
+          "road_count": 4,
+          "episode_count": 8,
+          "first_episode_url": "https://www.fqdm.cc/index.php/vod/play/id/13407/sid/2/nid/1.html"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟢",
+      "health": "healthy",
+      "total_latency_ms": 3097.2,
+      "diagnosis_category": "healthy",
+      "diagnosis_sub_reason": "healthy_revivable",
+      "diagnosis_summary": "命中「海贼王」(4线路/3768集)，虽标 deprecated 但实测可用",
+      "name": "fcdm",
+      "api": "6",
+      "version": "1.0",
+      "base_url": "https://fcdm.org.cn/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 1261.4,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://fcdm.org.cn/",
+          "content_bytes": 34685
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 769.4,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 21,
+          "first_name": "海贼王 海贼王，女英雄们的故事 海贼王特别篇 Romance Dawn 海贼王谈恋爱 海贼王剧场版9：冬季绽放的奇迹之樱 海贼王剧场版01：黄金岛冒险（日语版） 海贼王 萨博篇 三兄弟的羁绊 奇迹的再会和被继承的意志 海贼王特别篇：黄金之心 航海王：红发歌姬 海贼王梅利篇：另一名同伴的故事 海贼王SP：路飞落下 秘境 海肚脐的大冒险 海贼王剧场版Z 航海王 航海王：狂热行动 (普通话) 海贼王剧场版8：沙漠公主与海盗们 海贼王剧场版3：珍兽岛的乔巴王国 海贼王电影版：追寻草帽 海贼王剧场版7：机关城的机械巨兵 海贼王 东海特别篇 路飞与四位伙伴的大冒险！！ 海贼王路飞篇：手掌岛的冒险 海贼王剧场版5：被诅咒的圣剑",
+          "detail_url": "https://fcdm.org.cn/p/40176/"
+        }
+      },
+      "l3": {
+        "status": "passed",
+        "latency_ms": 1066.4,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://fcdm.org.cn/p/40176/",
+          "road_count": 4,
+          "episode_count": 3768,
+          "first_episode_url": "https://fcdm.org.cn/v/40176-1-1/"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 1127.4,
+      "diagnosis_category": "domain_redirect",
+      "diagnosis_sub_reason": "domain_migrated",
+      "diagnosis_summary": "[域名跳转] https://www.baimaodm.com -> https://www.bmddm.com",
+      "name": "baimao",
+      "api": "5",
+      "version": "1.0",
+      "base_url": "https://www.baimaodm.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 663.8,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.bmddm.com/",
+          "content_bytes": 72868
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 251.1,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 24,
+          "first_name": "海贼王子",
+          "detail_url": "https://www.baimaodm.com/show/145691.html"
+        }
+      },
+      "l3": {
+        "status": "failed",
+        "latency_ms": 212.5,
+        "reason": "no_episodes",
+        "evidence": {
+          "mode": "xpath",
+          "detail_url": "https://www.baimaodm.com/show/145691.html",
+          "matched_roads": 1
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 1486.9,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "xpath_chapter_broken",
+      "diagnosis_summary": "[选择器失效] L2 正常，L3 章节线路解析失败 (no_chapter_roads)",
+      "name": "xigua",
+      "api": "3",
+      "version": "1.0",
+      "base_url": "https://cn.xgcartoon.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 609.3,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://cn.xgcartoon.com/",
+          "content_bytes": 235968
+        }
+      },
+      "l2": {
+        "status": "passed",
+        "latency_ms": 419.4,
+        "reason": "ok",
+        "evidence": {
+          "mode": "xpath",
+          "keyword": "海贼王",
+          "tried_keywords": [
+            "海贼王"
+          ],
+          "result_count": 100,
+          "first_name": "航海王（海贼王）【日语】",
+          "detail_url": "https://cn.xgcartoon.com/detail/haizeiwangriyu-weitianrongyilang"
+        }
+      },
+      "l3": {
+        "status": "failed",
+        "latency_ms": 458.2,
+        "reason": "no_chapter_roads",
+        "evidence": {
+          "detail_url": "https://cn.xgcartoon.com/detail/haizeiwangriyu-weitianrongyilang"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 959.0,
+      "diagnosis_category": "anti_crawler",
+      "diagnosis_sub_reason": "declared_anti_crawler",
+      "diagnosis_summary": "[反爬拦截] 已声明 antiCrawler 验证码保护，探针礼貌跳过",
+      "name": "LMM",
+      "api": "7",
+      "version": "2.6",
+      "base_url": "https://www.lmm21.com",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": true,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 959.0,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.lmm21.com",
+          "content_bytes": 108675
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "anti_crawler",
+        "evidence": {
+          "anti_crawler_enabled": true
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 1167.3,
+      "diagnosis_category": "anti_crawler",
+      "diagnosis_sub_reason": "declared_anti_crawler",
+      "diagnosis_summary": "[反爬拦截] 已声明 antiCrawler 验证码保护，探针礼貌跳过",
+      "name": "mutefun",
+      "api": "9",
+      "version": "1.6",
+      "base_url": "https://www.mutedm.com",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": true,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 1167.3,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.mutedm.com",
+          "content_bytes": 129551
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "anti_crawler",
+        "evidence": {
+          "anti_crawler_enabled": true
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 1243.6,
+      "diagnosis_category": "domain_redirect",
+      "diagnosis_sub_reason": "redirected_to_covered_domain",
+      "diagnosis_summary": "[域名跳转] https://anime.xifanacg.com -> https://next.xifanacg.com（同时开启验证码保护）（新域名已由 `xfdmnext` 🟢 覆盖）",
+      "name": "xfdm",
+      "api": "6",
+      "version": "2.1",
+      "base_url": "https://anime.xifanacg.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": true,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 1243.6,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://next.xifanacg.com/",
+          "content_bytes": 506005
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "anti_crawler",
+        "evidence": {
+          "anti_crawler_enabled": true
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 1684.7,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "api_search_broken",
+      "diagnosis_summary": "[选择器失效] L2 JSON 搜索解析失败 (empty_search_results)",
+      "name": "bnl",
+      "api": "10",
+      "version": "1.0",
+      "base_url": "https://bangumi.nl",
+      "search_mode": "api",
+      "chapter_mode": "api",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 733.8,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://bangumi.nl",
+          "content_bytes": 29458
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 950.9,
+        "reason": "empty_search_results",
+        "evidence": {
+          "mode": "api",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "empty_search_results",
+            "empty_search_results",
+            "empty_search_results"
+          ],
+          "last_url": "https://bangumi.nl/api/animes/search?keyword=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85&page=1",
+          "status_code": 200
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 811.1,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "spa_or_stub_page",
+      "diagnosis_summary": "[选择器失效] 首页仅 114B 疑似前端 SPA/中转壳，XPath 检索为空",
+      "name": "kimani",
+      "api": "1",
+      "version": "0.0.1",
+      "base_url": "https://kimani22.com",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 300.6,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://kimani22.com",
+          "content_bytes": 114
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 510.5,
+        "reason": "empty_search_results",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "empty_search_results",
+            "empty_search_results",
+            "empty_search_results"
+          ],
+          "last_url": "https://kimani22.com/index.php/vod/search.html?wd=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+          "status_code": 200
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 824.7,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "spa_or_stub_page",
+      "diagnosis_summary": "[选择器失效] 首页仅 1126B 疑似前端 SPA/中转壳，XPath 检索为空",
+      "name": "pekolove",
+      "api": "2",
+      "version": "1.0",
+      "base_url": "https://acg.pekolove.net/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 276.0,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://acg.pekolove.net/",
+          "content_bytes": 1126
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 548.7,
+        "reason": "empty_search_results",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "empty_search_results",
+            "empty_search_results",
+            "empty_search_results"
+          ],
+          "last_url": "https://acg.pekolove.net/?s=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+          "status_code": 200
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 865.2,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "spa_or_stub_page",
+      "diagnosis_summary": "[选择器失效] 首页仅 475B 疑似前端 SPA/中转壳，XPath 检索为空",
+      "name": "IF",
+      "api": "1",
+      "version": "1.0",
+      "base_url": "https://www.lffun.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 369.0,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.lffun.com/",
+          "content_bytes": 475
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 496.2,
+        "reason": "empty_search_results",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "empty_search_results",
+            "empty_search_results",
+            "empty_search_results"
+          ],
+          "last_url": "https://www.lffun.com/vodsearch/-------------.html?wd=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+          "status_code": 200
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 1014.1,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "search_endpoint_broken",
+      "diagnosis_summary": "[选择器失效] L2 搜索接口返回 http_404",
+      "name": "gugu3",
+      "api": "5",
+      "version": "1.3",
+      "base_url": "https://www.gugu3.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 406.8,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.gugu3.com/",
+          "content_bytes": 14644
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 607.3,
+        "reason": "http_404",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "http_404",
+            "http_404",
+            "http_404"
+          ],
+          "last_url": "https://www.gugu3.com/index.php/vod/search.html?wd=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+          "status_code": 404
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 1124.7,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "search_endpoint_broken",
+      "diagnosis_summary": "[选择器失效] L2 搜索接口返回 http_502",
+      "name": "Fantuan",
+      "api": "5",
+      "version": "2.0",
+      "base_url": "https://acgpost.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 337.0,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://acgpost.com/",
+          "content_bytes": 77200
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 787.7,
+        "reason": "http_502",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "http_502",
+            "http_502",
+            "http_502"
+          ],
+          "last_url": "https://acgpost.com/search.html?wd=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+          "status_code": 502
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 1207.6,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "spa_or_stub_page",
+      "diagnosis_summary": "[选择器失效] 首页仅 1580B 疑似前端 SPA/中转壳，XPath 检索为空",
+      "name": "bobodm",
+      "api": "4",
+      "version": "1.0",
+      "base_url": "http://www.bobodm.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 463.4,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "http://www.bobodm.com/",
+          "content_bytes": 1580
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 744.2,
+        "reason": "empty_search_results",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "empty_search_results",
+            "empty_search_results",
+            "empty_search_results"
+          ],
+          "last_url": "http://www.bobodm.com/vodsearch/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85-------------.html",
+          "status_code": 200
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 1278.5,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "search_endpoint_broken",
+      "diagnosis_summary": "[选择器失效] L2 搜索接口返回 http_404",
+      "name": "xiaobao",
+      "api": "1",
+      "version": "0.0.1",
+      "base_url": "https://www.xiaobaotv.app",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 304.0,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.xiaobaotv.app",
+          "content_bytes": 4730
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 974.5,
+        "reason": "http_404",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "http_404",
+            "http_404",
+            "http_404"
+          ],
+          "last_url": "https://www.xiaobaotv.app/vod/search/-------------.html?wd=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+          "status_code": 404
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 1321.4,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "spa_or_stub_page",
+      "diagnosis_summary": "[选择器失效] 首页仅 475B 疑似前端 SPA/中转壳，XPath 检索为空",
+      "name": "moefan",
+      "api": "4",
+      "version": "1.0",
+      "base_url": "https://www.moefan.cc/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 625.2,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.moefan.cc/",
+          "content_bytes": 475
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 696.2,
+        "reason": "empty_search_results",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "empty_search_results",
+            "empty_search_results",
+            "empty_search_results"
+          ],
+          "last_url": "https://www.moefan.cc/index.php/vod/search.html?wd=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+          "status_code": 200
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 1547.2,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "search_endpoint_broken",
+      "diagnosis_summary": "[选择器失效] L2 搜索接口返回 http_404",
+      "name": "libvio",
+      "api": "4",
+      "version": "0.4",
+      "base_url": "https://www.libvio.cc/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 583.9,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.libvio.cc/",
+          "content_bytes": 12754
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 963.3,
+        "reason": "http_404",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "http_404",
+            "http_404",
+            "http_404"
+          ],
+          "last_url": "https://www.libvio.cc/search/-------------.html?wd=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85&submit=",
+          "status_code": 404
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 2231.1,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "search_endpoint_broken",
+      "diagnosis_summary": "[选择器失效] L2 搜索接口返回 http_404（同域名已由 `huazidm` 🟢 替代）",
+      "name": "HZDM",
+      "api": "1",
+      "version": "1.0",
+      "base_url": "https://www.huazidm.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 840.8,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.huazidm.com/",
+          "content_bytes": 2355
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 1390.3,
+        "reason": "http_404",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "http_404",
+            "http_404",
+            "http_404"
+          ],
+          "last_url": "https://www.huazidm.com/vodsearch/-------------.html?wd=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+          "status_code": 404
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 2339.6,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "search_endpoint_broken",
+      "diagnosis_summary": "[选择器失效] L2 搜索接口返回 http_404",
+      "name": "BF",
+      "api": "1",
+      "version": "1.1",
+      "base_url": "https://bilfun.cc/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 1281.7,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://bilfun.cc/",
+          "content_bytes": 76371
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 1057.9,
+        "reason": "http_404",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "http_404",
+            "http_404",
+            "http_404"
+          ],
+          "last_url": "https://bilfun.cc/bilfunsearch/-------------.html?wd=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+          "status_code": 404
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 2450.4,
+      "diagnosis_category": "selector_broken",
+      "diagnosis_sub_reason": "search_endpoint_broken",
+      "diagnosis_summary": "[选择器失效] L2 搜索接口返回 http_404",
+      "name": "yinghua",
+      "api": "4",
+      "version": "1.2",
+      "base_url": "http://www.iyinghua.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 1448.3,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "http://www.iyinghua.com/",
+          "content_bytes": 849
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 1002.1,
+        "reason": "http_404",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "http_404",
+            "http_404",
+            "http_404"
+          ],
+          "last_url": "http://www.iyinghua.com/search/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85/",
+          "status_code": 404
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 5938.0,
+      "diagnosis_category": "domain_redirect",
+      "diagnosis_sub_reason": "domain_migrated",
+      "diagnosis_summary": "[域名跳转] https://www.mutean.com -> https://www.mutefun.tv",
+      "name": "MT",
+      "api": "1",
+      "version": "1.0",
+      "base_url": "https://www.mutean.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "passed",
+        "latency_ms": 4185.3,
+        "reason": "ok",
+        "evidence": {
+          "status_code": 200,
+          "url": "https://www.mutefun.tv/",
+          "content_bytes": 142271
+        }
+      },
+      "l2": {
+        "status": "failed",
+        "latency_ms": 1752.7,
+        "reason": "empty_search_results",
+        "evidence": {
+          "mode": "xpath",
+          "tried_keywords": [
+            "海贼王",
+            "EVA",
+            "火影忍者"
+          ],
+          "reasons": [
+            "empty_search_results",
+            "empty_search_results",
+            "empty_search_results"
+          ],
+          "last_url": "https://www.mutefun.tv/vodsearch/-------------.html?wd=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85",
+          "status_code": 200,
+          "waf_hint": "安全验证"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🟡",
+      "health": "degraded",
+      "total_latency_ms": 948.8,
+      "diagnosis_category": "anti_crawler",
+      "diagnosis_sub_reason": "declared_anti_crawler",
+      "diagnosis_summary": "[反爬拦截] 已声明 antiCrawler 验证码保护，探针礼貌跳过",
+      "name": "ciyuancheng",
+      "api": "6",
+      "version": "2.0",
+      "base_url": "https://www.cycani.org/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": true,
+      "attempts": 1,
+      "l1": {
+        "status": "skipped",
+        "latency_ms": 948.8,
+        "reason": "anti_crawler",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://www.cycani.org/"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 320.4,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_tls_error",
+      "diagnosis_summary": "L1 不可达 (tls_error)",
+      "name": "qifun",
+      "api": "7",
+      "version": "2.1",
+      "base_url": "https://www.qifun.cc/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": true,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 320.4,
+        "reason": "tls_error",
+        "evidence": {
+          "url": "https://www.qifun.cc/",
+          "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 850.2,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_dns_error",
+      "diagnosis_summary": "L1 不可达 (dns_error)",
+      "name": "aowu",
+      "api": "6",
+      "version": "2.0",
+      "base_url": "https://www.aowu.tv/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": true,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 850.2,
+        "reason": "dns_error",
+        "evidence": {
+          "url": "https://www.aowu.tv/",
+          "error": "[Errno -2] Name or service not known"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 141.0,
+      "diagnosis_category": "active_dead",
+      "diagnosis_sub_reason": "l1_waf_or_geo_http_403",
+      "diagnosis_summary": "[现役受阻] L1 返回 http_403, Attention Required! | Cloudflare（疑似机房 IP 封禁或反爬墙）",
+      "name": "dalvdm",
+      "api": "9",
+      "version": "1.2",
+      "base_url": "https://www.sbdl.cc/",
+      "search_mode": "api",
+      "chapter_mode": "xpath",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 141.0,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://www.sbdl.cc/",
+          "waf_hint": "Attention Required! | Cloudflare"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 521.9,
+      "diagnosis_category": "active_dead",
+      "diagnosis_sub_reason": "l1_waf_or_geo_http_403",
+      "diagnosis_summary": "[现役受阻] L1 返回 http_403, Attention Required! | Cloudflare（疑似机房 IP 封禁或反爬墙）",
+      "name": "AGE",
+      "api": "5",
+      "version": "1.6",
+      "base_url": "https://www.agedm.io/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 521.9,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://www.agedm.io/",
+          "waf_hint": "Attention Required! | Cloudflare"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 1397.1,
+      "diagnosis_category": "active_dead",
+      "diagnosis_sub_reason": "l1_http_404",
+      "diagnosis_summary": "[现役失联] L1 不可达 (http_404)",
+      "name": "mgnacg",
+      "api": "9",
+      "version": "1.2",
+      "base_url": "https://www.mgnacg.com/media/",
+      "search_mode": "api",
+      "chapter_mode": "xpath",
+      "deprecated": false,
+      "listed_in_index": true,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 1397.1,
+        "reason": "http_404",
+        "evidence": {
+          "status_code": 404,
+          "url": "https://www.mgnacg.com/media/"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 122.2,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_connect_error",
+      "diagnosis_summary": "L1 不可达 (connect_error)",
+      "name": "qdm",
+      "api": "4",
+      "version": "1.3",
+      "base_url": "https://www.qdm8.cc/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 122.2,
+        "reason": "connect_error",
+        "evidence": {
+          "url": "https://www.qdm8.cc/",
+          "error": ""
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 186.0,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_dns_error",
+      "diagnosis_summary": "L1 不可达 (dns_error)",
+      "name": "NT",
+      "api": "1",
+      "version": "1.2",
+      "base_url": "https://www.ntdm8.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 186.0,
+        "reason": "dns_error",
+        "evidence": {
+          "url": "https://www.ntdm8.com/",
+          "error": "[Errno -2] Name or service not known"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 200.8,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_connect_error",
+      "diagnosis_summary": "L1 不可达 (connect_error)",
+      "name": "mitaodm",
+      "api": "1",
+      "version": "1.0",
+      "base_url": "https://www.mitaodm.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 200.8,
+        "reason": "connect_error",
+        "evidence": {
+          "url": "https://www.mitaodm.com/",
+          "error": ""
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 206.9,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_403",
+      "diagnosis_summary": "L1 不可达 (http_403)",
+      "name": "mwcy",
+      "api": "4",
+      "version": "1.2",
+      "base_url": "https://www.mwcy.net/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 206.9,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://www.mwcy.net/",
+          "waf_hint": "cf-mitigated:challenge"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 209.8,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_403",
+      "diagnosis_summary": "L1 不可达 (http_403)",
+      "name": "qkan9",
+      "api": "4",
+      "version": "1.0",
+      "base_url": "https://www.qkan9.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 209.8,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://www.qkan9.com/",
+          "waf_hint": "cf-mitigated:challenge"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 211.2,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_connect_error",
+      "diagnosis_summary": "L1 不可达 (connect_error)",
+      "name": "295yhw",
+      "api": "4",
+      "version": "1.0",
+      "base_url": "https://www.295yhw.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 211.2,
+        "reason": "connect_error",
+        "evidence": {
+          "url": "https://www.295yhw.com/",
+          "error": ""
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 221.4,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_tls_error",
+      "diagnosis_summary": "L1 不可达 (tls_error)",
+      "name": "mcy",
+      "api": "2",
+      "version": "1.0",
+      "base_url": "https://www.mcydh.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 221.4,
+        "reason": "tls_error",
+        "evidence": {
+          "url": "https://www.mcydh.com/",
+          "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 226.8,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_dns_error",
+      "diagnosis_summary": "L1 不可达 (dns_error)",
+      "name": "1ANI",
+      "api": "1",
+      "version": "1.4",
+      "base_url": "https://anime.d1dm.xyz/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 226.8,
+        "reason": "dns_error",
+        "evidence": {
+          "url": "https://anime.d1dm.xyz/",
+          "error": "[Errno -5] No address associated with hostname"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 228.8,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_403",
+      "diagnosis_summary": "L1 不可达 (http_403)",
+      "name": "k8dm",
+      "api": "4",
+      "version": "0.1",
+      "base_url": "https://k8dm.com",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 228.8,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://k8dm.com",
+          "waf_hint": "cf-mitigated:challenge"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 233.3,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_tls_error",
+      "diagnosis_summary": "L1 不可达 (tls_error)",
+      "name": "qimi",
+      "api": "4",
+      "version": "1.2",
+      "base_url": "https://www.qimiqimi.net/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 233.3,
+        "reason": "tls_error",
+        "evidence": {
+          "url": "https://www.qimiqimi.net/",
+          "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 239.3,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_tls_error",
+      "diagnosis_summary": "L1 不可达 (tls_error)",
+      "name": "ziyedm",
+      "api": "1",
+      "version": "1.2",
+      "base_url": "https://www.ziyedm.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 239.3,
+        "reason": "tls_error",
+        "evidence": {
+          "url": "https://www.ziyedm.com/",
+          "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 251.1,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_tls_error",
+      "diagnosis_summary": "L1 不可达 (tls_error)",
+      "name": "jzsdm",
+      "api": "4",
+      "version": "1.0",
+      "base_url": "https://www.jzsdm1.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 251.1,
+        "reason": "tls_error",
+        "evidence": {
+          "url": "https://www.jzsdm1.com/",
+          "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 257.0,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_connect_error",
+      "diagnosis_summary": "L1 不可达 (connect_error)",
+      "name": "ant",
+      "api": "1",
+      "version": "0.0.2",
+      "base_url": "https://www.mayi520.org/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 257.0,
+        "reason": "connect_error",
+        "evidence": {
+          "url": "https://www.mayi520.org/",
+          "error": "All connection attempts failed"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 261.8,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_tls_error",
+      "diagnosis_summary": "L1 不可达 (tls_error)",
+      "name": "XY",
+      "api": "1",
+      "version": "1.0",
+      "base_url": "https://www.xiyedm.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 261.8,
+        "reason": "tls_error",
+        "evidence": {
+          "url": "https://www.xiyedm.com/",
+          "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 271.7,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_tls_error",
+      "diagnosis_summary": "L1 不可达 (tls_error)",
+      "name": "nyafun",
+      "api": "3",
+      "version": "0.0.3",
+      "base_url": "https://www.nyadm.net/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 271.7,
+        "reason": "tls_error",
+        "evidence": {
+          "url": "https://www.nyadm.net/",
+          "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 302.7,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_403",
+      "diagnosis_summary": "L1 不可达 (http_403)",
+      "name": "eacg",
+      "api": "1",
+      "version": "0.0.1",
+      "base_url": "https://eacg1.com",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 302.7,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://eacg1.com",
+          "waf_hint": "cf-mitigated:challenge"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 304.0,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_tls_error",
+      "diagnosis_summary": "L1 不可达 (tls_error)",
+      "name": "nekodm",
+      "api": "2",
+      "version": "1.2",
+      "base_url": "https://nekodm.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 304.0,
+        "reason": "tls_error",
+        "evidence": {
+          "url": "https://nekodm.com/",
+          "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 314.8,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_403",
+      "diagnosis_summary": "L1 不可达 (http_403)",
+      "name": "anime7",
+      "api": "4",
+      "version": "1.0",
+      "base_url": "https://anime7.top/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 314.8,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://anime7.top/",
+          "waf_hint": "cf-mitigated:challenge"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 339.1,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_403",
+      "diagnosis_summary": "L1 不可达 (http_403)",
+      "name": "80tv",
+      "api": "1",
+      "version": "1.0",
+      "base_url": "https://www.80s-tv.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 339.1,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://www.deqco.com/#vs_rf=80s-tv.com",
+          "waf_hint": "cf-mitigated:challenge"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 340.0,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_tls_error",
+      "diagnosis_summary": "L1 不可达 (tls_error)",
+      "name": "mitang",
+      "api": "1",
+      "version": "0.0.2",
+      "base_url": "https://www.mitang.tv",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 340.0,
+        "reason": "tls_error",
+        "evidence": {
+          "url": "https://www.mitang.tv",
+          "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 374.7,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_tls_error",
+      "diagnosis_summary": "L1 不可达 (tls_error)",
+      "name": "omofun03",
+      "api": "5",
+      "version": "1.1",
+      "base_url": "https://omofun03.top/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 374.7,
+        "reason": "tls_error",
+        "evidence": {
+          "url": "https://omofun03.top/",
+          "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 377.4,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_connect_error",
+      "diagnosis_summary": "L1 不可达 (connect_error)",
+      "name": "mifun",
+      "api": "4",
+      "version": "1.0",
+      "base_url": "https://mifun.tw/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 377.4,
+        "reason": "connect_error",
+        "evidence": {
+          "url": "https://mifun.tw/",
+          "error": "All connection attempts failed"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 439.8,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_520",
+      "diagnosis_summary": "L1 不可达 (http_520)",
+      "name": "brovod",
+      "api": "2",
+      "version": "1.1",
+      "base_url": "https://www.brovod.com",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 439.8,
+        "reason": "http_520",
+        "evidence": {
+          "status_code": 520,
+          "url": "https://www.brovod.com"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 440.1,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_connect_error",
+      "diagnosis_summary": "L1 不可达 (connect_error)",
+      "name": "hfkzm",
+      "api": "5",
+      "version": "1.1",
+      "base_url": "https://hfkzm.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 440.1,
+        "reason": "connect_error",
+        "evidence": {
+          "url": "https://hfkzm.com/",
+          "error": "All connection attempts failed"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 454.5,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_parked_domain",
+      "diagnosis_summary": "域名停放/出售 (出售)",
+      "name": "tt776b",
+      "api": "4",
+      "version": "1.0",
+      "base_url": "https://www.tt776b.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 454.5,
+        "reason": "parked_domain",
+        "evidence": {
+          "url": "https://www.tt776b.com/",
+          "content_bytes": 1771,
+          "matched": "出售"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 472.7,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_connect_error",
+      "diagnosis_summary": "L1 不可达 (connect_error)",
+      "name": "233dm",
+      "api": "2",
+      "version": "1.0",
+      "base_url": "https://www.233dm.cc",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 472.7,
+        "reason": "connect_error",
+        "evidence": {
+          "url": "https://www.233dm.cc",
+          "error": "All connection attempts failed"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 535.3,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_tls_error",
+      "diagnosis_summary": "L1 不可达 (tls_error)",
+      "name": "xiapidm",
+      "api": "1",
+      "version": "1.0",
+      "base_url": "https://xiapidm.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 535.3,
+        "reason": "tls_error",
+        "evidence": {
+          "url": "https://xiapidm.com/",
+          "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xiapidm.com'. (_ssl.c:1011)"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 638.4,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_500",
+      "diagnosis_summary": "L1 不可达 (http_500)",
+      "name": "xfdmneo",
+      "api": "6",
+      "version": "1.1",
+      "base_url": "https://dm1.xfdm.pro/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 638.4,
+        "reason": "http_500",
+        "evidence": {
+          "status_code": 500,
+          "url": "https://dm1.xfdm.pro/"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 664.6,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_466",
+      "diagnosis_summary": "L1 不可达 (http_466)",
+      "name": "dms",
+      "api": "2",
+      "version": "1.0",
+      "base_url": "https://www.agedms.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 664.6,
+        "reason": "http_466",
+        "evidence": {
+          "status_code": 466,
+          "url": "https://www.agedms.com/"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 706.2,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_403",
+      "diagnosis_summary": "L1 不可达 (http_403)",
+      "name": "cyfz",
+      "api": "4",
+      "version": "1.0",
+      "base_url": "https://www.cyfz.vip/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 706.2,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://www.cyfz.vip/"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 738.5,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_dns_error",
+      "diagnosis_summary": "L1 不可达 (dns_error)",
+      "name": "dmghg",
+      "api": "7",
+      "version": "1.0",
+      "base_url": "https://www.dmghg1.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 738.5,
+        "reason": "dns_error",
+        "evidence": {
+          "url": "https://www.dmghg1.com/",
+          "error": "[Errno -2] Name or service not known"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 768.3,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_error",
+      "diagnosis_summary": "L1 不可达 (http_error)",
+      "name": "gpjda",
+      "api": "5",
+      "version": "1.0",
+      "base_url": "https://www.gpjda.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 768.3,
+        "reason": "http_error",
+        "evidence": {
+          "url": "https://www.gpjda.com/",
+          "error": "Server disconnected without sending a response."
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 987.5,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_401",
+      "diagnosis_summary": "L1 不可达 (http_401)",
+      "name": "AnFuns",
+      "api": "1",
+      "version": "0.1",
+      "base_url": "https://www.anfuns.org/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 987.5,
+        "reason": "http_401",
+        "evidence": {
+          "status_code": 401,
+          "url": "http://ww547.anfuns.org/?tkn=19vnMT3S"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 1015.2,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_401",
+      "diagnosis_summary": "L1 不可达 (http_401)",
+      "name": "clicli",
+      "api": "3",
+      "version": "0.5",
+      "base_url": "https://www.clicli.pro",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 1015.2,
+        "reason": "http_401",
+        "evidence": {
+          "status_code": 401,
+          "url": "http://ww547.clicli.pro/?tkn=19vnMT3S"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 1185.4,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_403",
+      "diagnosis_summary": "L1 不可达 (http_403)",
+      "name": "TvTFun",
+      "api": "9",
+      "version": "1.3",
+      "base_url": "https://www.tvtfun.net",
+      "search_mode": "api",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 1185.4,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://www.tvtfun.net",
+          "waf_hint": "cf-mitigated:challenge"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 1222.9,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_connect_error",
+      "diagnosis_summary": "L1 不可达 (connect_error)",
+      "name": "dmand",
+      "api": "4",
+      "version": "1.1",
+      "base_url": "https://www.88dmw.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 1222.9,
+        "reason": "connect_error",
+        "evidence": {
+          "url": "https://www.88dmw.com/",
+          "error": "All connection attempts failed"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 1251.4,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_403",
+      "diagnosis_summary": "L1 不可达 (http_403)",
+      "name": "skr",
+      "api": "4",
+      "version": "0.5",
+      "base_url": "https://skr.skr1.cc:666/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 1251.4,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://skr.skr1.cc:666/",
+          "waf_hint": "人机验证"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 1609.8,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_403",
+      "diagnosis_summary": "L1 不可达 (http_403)",
+      "name": "9ciyuan",
+      "api": "1",
+      "version": "1.3",
+      "base_url": "https://www.jcydm1.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 1609.8,
+        "reason": "http_403",
+        "evidence": {
+          "status_code": 403,
+          "url": "https://www.jcydm1.com/"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 1679.0,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_http_401",
+      "diagnosis_summary": "L1 不可达 (http_401)",
+      "name": "mengfan",
+      "api": "1",
+      "version": "1.2",
+      "base_url": "https://www.mfan.tv/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 1,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 1679.0,
+        "reason": "http_401",
+        "evidence": {
+          "status_code": 401,
+          "url": "http://ww547.mfan.tv/?tkn=19vnMT3S"
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 6056.7,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_timeout",
+      "diagnosis_summary": "L1 不可达 (timeout)",
+      "name": "enlie",
+      "api": "5",
+      "version": "1.0",
+      "base_url": "https://enlienli.link/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 6056.7,
+        "reason": "timeout",
+        "evidence": {
+          "url": "https://enlienli.link/",
+          "error": ""
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 6089.2,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_timeout",
+      "diagnosis_summary": "L1 不可达 (timeout)",
+      "name": "zkk79",
+      "api": "4",
+      "version": "1.0",
+      "base_url": "https://www.zkk79.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 6089.2,
+        "reason": "timeout",
+        "evidence": {
+          "url": "https://www.zkk79.com/",
+          "error": ""
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 6167.4,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_timeout",
+      "diagnosis_summary": "L1 不可达 (timeout)",
+      "name": "ffdm",
+      "api": "4",
+      "version": "1.0",
+      "base_url": "https://www.ffdm.cc/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 6167.4,
+        "reason": "timeout",
+        "evidence": {
+          "url": "https://www.ffdm.cc/",
+          "error": ""
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 6168.7,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_timeout",
+      "diagnosis_summary": "L1 不可达 (timeout)",
+      "name": "ezdmw",
+      "api": "8",
+      "version": "1.2",
+      "base_url": "https://m.ezdmw.org/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 6168.7,
+        "reason": "timeout",
+        "evidence": {
+          "url": "https://m.ezdmw.org/",
+          "error": ""
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 10133.1,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_timeout",
+      "diagnosis_summary": "L1 不可达 (timeout)",
+      "name": "ylsp",
+      "api": "4",
+      "version": "1.1",
+      "base_url": "https://www.ylys.cc/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 10133.1,
+        "reason": "timeout",
+        "evidence": {
+          "url": "https://www.ylys.cc/",
+          "error": ""
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 10133.5,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_timeout",
+      "diagnosis_summary": "L1 不可达 (timeout)",
+      "name": "dlma",
+      "api": "4",
+      "version": "1.1",
+      "base_url": "https://www.dmla5.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 10133.5,
+        "reason": "timeout",
+        "evidence": {
+          "url": "https://www.dmla5.com/",
+          "error": ""
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 10181.8,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_timeout",
+      "diagnosis_summary": "L1 不可达 (timeout)",
+      "name": "mandao",
+      "api": "4",
+      "version": "1.3",
+      "base_url": "https://www.mengdao.tv/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 10181.8,
+        "reason": "timeout",
+        "evidence": {
+          "url": "https://www.mengdao.tv/",
+          "error": ""
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    },
+    {
+      "badge": "🔴",
+      "health": "dead",
+      "total_latency_ms": 10225.4,
+      "diagnosis_category": "deprecated_dead",
+      "diagnosis_sub_reason": "l1_timeout",
+      "diagnosis_summary": "L1 不可达 (timeout)",
+      "name": "omofunz",
+      "api": "2",
+      "version": "1.0",
+      "base_url": "https://omofunz.com/",
+      "search_mode": "xpath",
+      "chapter_mode": "xpath",
+      "deprecated": true,
+      "listed_in_index": false,
+      "anti_crawler": false,
+      "attempts": 2,
+      "l1": {
+        "status": "failed",
+        "latency_ms": 10225.4,
+        "reason": "timeout",
+        "evidence": {
+          "url": "https://omofunz.com/",
+          "error": ""
+        }
+      },
+      "l2": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L1"
+        }
+      },
+      "l3": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "upstream_failed",
+        "evidence": {
+          "depends_on": "L2"
+        }
+      },
+      "l4": {
+        "status": "skipped",
+        "latency_ms": 0.0,
+        "reason": "deep_disabled",
+        "evidence": {}
+      }
+    }
+  ]
+}

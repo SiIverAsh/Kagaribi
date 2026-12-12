@@ -1,0 +1,118 @@
+diff --git a/yishijie.json b/yishijie.json
+--- a/yishijie.json
++++ b/yishijie.json
+@@ -1,5 +1,4 @@
+ {
+-  "deprecated": true,
+   "api": "4",
+   "type": "anime",
+   "name": "yishijie",
+@@ -9,7 +8,7 @@
+   "useNativePlayer": true,
+   "userAgent": "",
+   "baseURL": "https://www.dmmiku.com/",
+-  "searchURL":"https://www.dmmiku.com/index.php/vod/search.html?wd=@keyword&submit=",
++  "searchURL": "https://www.dmmiku.com/index.php/vod/search.html?wd=@keyword&submit=",
+   "searchList": "//div[2]/div[2]/div[1]/ul//li",
+   "searchName": "//div[2]/h4/a",
+   "searchResult": "//div[2]/div/a",
+diff --git a/omofun.json b/omofun.json
+--- a/omofun.json
++++ b/omofun.json
+@@ -1,5 +1,4 @@
+ {
+-  "deprecated": true,
+   "api": "5",
+   "type": "anime",
+   "name": "omofun",
+diff --git a/MXdm.json b/MXdm.json
+--- a/MXdm.json
++++ b/MXdm.json
+@@ -1,5 +1,4 @@
+ {
+-  "deprecated": true,
+   "api": "5",
+   "type": "anime",
+   "name": "MXdm",
+diff --git a/WYDM.json b/WYDM.json
+--- a/WYDM.json
++++ b/WYDM.json
+@@ -1,6 +1,4 @@
+-
+ {
+-    "deprecated": true,
+     "api": "4",
+     "type": "anime",
+     "name": "WYDM",
+@@ -10,7 +8,7 @@
+     "useNativePlayer": true,
+     "userAgent": "",
+     "baseURL": "https://www.vdm5.com/",
+-    "searchURL":"https://www.vdm5.com/search_-------------.html?wd=@keyword",
++    "searchURL": "https://www.vdm5.com/search_-------------.html?wd=@keyword",
+     "searchList": "//div[1]/div/div[1]/div/div/div[2]/ul/li",
+     "searchName": "//div[2]/h3/a",
+     "searchResult": "//div[2]/h3/a",
+diff --git a/akianime.json b/akianime.json
+--- a/akianime.json
++++ b/akianime.json
+@@ -1,5 +1,4 @@
+ {
+-    "deprecated": true,
+     "api": "4",
+     "type": "anime",
+     "name": "akianime",
+diff --git a/aafun.json b/aafun.json
+--- a/aafun.json
++++ b/aafun.json
+@@ -1,5 +1,4 @@
+ {
+-    "deprecated": true,
+     "api": "4",
+     "type": "anime",
+     "name": "aafun",
+diff --git a/sorani.json b/sorani.json
+--- a/sorani.json
++++ b/sorani.json
+@@ -1,5 +1,4 @@
+ {
+-  "deprecated": true,
+   "api": "8",
+   "type": "anime",
+   "name": "sorani",
+diff --git a/xfdmnext.json b/xfdmnext.json
+--- a/xfdmnext.json
++++ b/xfdmnext.json
+@@ -1,5 +1,4 @@
+ {
+-  "deprecated": true,
+   "api": "8",
+   "type": "anime",
+   "name": "xfdmnext",
+diff --git a/milimili.json b/milimili.json
+--- a/milimili.json
++++ b/milimili.json
+@@ -1,5 +1,4 @@
+ {
+-  "deprecated": true,
+   "api": "8",
+   "name": "milimili",
+   "version": "1.0",
+diff --git a/FQDM.json b/FQDM.json
+--- a/FQDM.json
++++ b/FQDM.json
+@@ -1,5 +1,4 @@
+ {
+-  "deprecated": true,
+   "api": "7",
+   "type": "anime",
+   "name": "FQDM",
+diff --git a/fcdm.json b/fcdm.json
+--- a/fcdm.json
++++ b/fcdm.json
+@@ -1,5 +1,4 @@
+ {
+-  "deprecated": true,
+   "api": "6",
+   "type": "anime",
+   "name": "fcdm",

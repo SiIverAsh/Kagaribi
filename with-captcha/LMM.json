@@ -1,0 +1,33 @@
+{
+  "api": "7",
+  "type": "anime",
+  "name": "LMM",
+  "version": "2.6",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://www.lmm21.com",
+  "searchURL": "https://www.lmm21.com/vod/search.html?wd=@keyword",
+  "searchList": "//div[@id='mdym']/div",
+  "searchName": "//h6[@class='title']/a",
+  "searchResult": "//h6[@class='title']/a",
+  "chapterRoads": "//div[contains(@class,'module-player-list')]",
+  "chapterResult": "//div[@class='scroll-content']/a",
+  "referer": "",
+  "searchMode": "xpath",
+  "chapterMode": "xpath",
+  "antiCrawlerConfig": {
+    "enabled": true,
+    "captchaType": 2,
+    "captchaImage": "",
+    "captchaInput": "",
+    "captchaButton": "//button[@id='smart-verify-btn']",
+    "captchaDetectType": 2,
+    "captchaDetectValue": "<title>身份验证",
+    "captchaScript": ""
+  }
+}

@@ -1,0 +1,50 @@
+diff --git a/mgnacg.json b/mgnacg.json
+--- a/mgnacg.json
++++ b/mgnacg.json
+@@ -1,4 +1,5 @@
+ {
++  "deprecated": true,
+   "api": "9",
+   "type": "anime",
+   "name": "mgnacg",
+diff --git a/baimao.json b/baimao.json
+--- a/baimao.json
++++ b/baimao.json
+@@ -3,14 +3,14 @@
+     "api": "5",
+     "type": "anime",
+     "name": "baimao",
+-    "version": "1.0",
++    "version": "1.1",
+     "muliSources": true,
+     "useWebview": true,
+     "useNativePlayer": true,
+     "userAgent": "",
+     "adBlocker": true,
+-    "baseURL": "https://www.baimaodm.com/",
+-    "searchURL":"https://www.baimaodm.com/s_all?ex=1&kw=@keyword",
++    "baseURL": "https://www.bmddm.com/",
++    "searchURL": "https://www.bmddm.com/s_all?ex=1&kw=@keyword",
+     "searchList": "//div[4]/div[2]/div[1]/ul/li",
+     "searchName": "//h2/a",
+     "searchResult": "//h2/a",
+diff --git a/MT.json b/MT.json
+--- a/MT.json
++++ b/MT.json
+@@ -3,13 +3,13 @@
+     "api": "1",
+     "type": "anime",
+     "name": "MT",
+-    "version": "1.0",
++    "version": "1.1",
+     "muliSources": true,
+     "useWebview": true,
+     "useNativePlayer": true,
+     "userAgent": "",
+-    "baseURL": "https://www.mutean.com/",
+-    "searchURL": "https://www.mutean.com/vodsearch/-------------.html?wd=@keyword",
++    "baseURL": "https://www.mutefun.tv/",
++    "searchURL": "https://www.mutefun.tv/vodsearch/-------------.html?wd=@keyword",
+     "searchList": "//div[1]/div[3]/div/div/div[3]/div//div",
+     "searchName": "//div[2]/div[1]/a/strong",
+     "searchResult": "//div[3]/a[2]",
