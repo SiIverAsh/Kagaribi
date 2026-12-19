@@ -1,0 +1,9 @@
+diff --git a/mgnacg.json b/mgnacg.json
+--- a/mgnacg.json
++++ b/mgnacg.json
+@@ -1,4 +1,5 @@
+ {
++  "deprecated": true,
+   "api": "9",
+   "type": "anime",
+   "name": "mgnacg",
