@@ -1,0 +1,73 @@
+{
+  "generated_at": "2027-01-02T13:00:59Z",
+  "default_scope": "all_healthy",
+  "total_rules": 19,
+  "active_healthy_count": 7,
+  "revived_deprecated_count": 12,
+  "captcha_included_count": 0,
+  "rules": [
+    "giriGiriLove",
+    "Fantuan",
+    "lzizy",
+    "moonci",
+    "DM84",
+    "7sefun",
+    "zakoway",
+    "blbl",
+    "omofun",
+    "FQDM",
+    "MXdm",
+    "yishijie",
+    "WYDM",
+    "mgnacg",
+    "aafun",
+    "akianime",
+    "milimili",
+    "sorani",
+    "fcdm"
+  ],
+  "variants": {
+    "active": {
+      "scope": "active_only",
+      "path": "active/index.json",
+      "total_rules": 7,
+      "rules": [
+        "giriGiriLove",
+        "Fantuan",
+        "lzizy",
+        "moonci",
+        "DM84",
+        "7sefun",
+        "zakoway"
+      ]
+    },
+    "with-captcha": {
+      "scope": "with_captcha",
+      "path": "with-captcha/index.json",
+      "total_rules": 21,
+      "rules": [
+        "giriGiriLove",
+        "Fantuan",
+        "lzizy",
+        "moonci",
+        "DM84",
+        "7sefun",
+        "zakoway",
+        "blbl",
+        "omofun",
+        "FQDM",
+        "MXdm",
+        "yishijie",
+        "WYDM",
+        "mgnacg",
+        "aafun",
+        "akianime",
+        "milimili",
+        "sorani",
+        "fcdm",
+        "LMM",
+        "mutefun"
+      ]
+    }
+  }
+}
